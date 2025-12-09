@@ -3,10 +3,9 @@
 ### About Me
 - 🎓 **Computer Engineering student** at UFPB  
 - 💼 **Computer Technician** (IFRN)  
-- 🍰 **21 years old**  
+- 🍰 **22 years old**  
 - 🌎 Living in **João Pessoa, PB, Brazil**  
 - 🔴 **Live streams** studying Development on [Twitch](https://www.twitch.tv/tataunoel)
-- 🐺 Member of [Tail UFPB](https://github.com/TailUFPB)
 
 ---
 
