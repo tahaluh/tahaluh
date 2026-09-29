@@ -1,68 +1,76 @@
-## Hello, I'm **Thauã Magalhães**! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
-
-### About Me
-- 🎓 **Computer Engineering student** at UFPB  
-- 💼 **Computer Technician** (IFRN)  
-- 🍰 **22 years old**  
-- 🌎 Living in **João Pessoa, PB, Brazil**  
-- 🔴 **Live streams** studying Development on [Twitch](https://www.twitch.tv/tataunoel)
-
----
-
-## Tools & Technologies
-
-### **Languages**
-
-<div style="display: flex; align-items: center; flex-wrap: wrap;">
-   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40"/>
-   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" width="40" height="40"/>
-   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="40" height="40"/>
-   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/lua/lua-original.svg" width="40" height="40"/>
-   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" width="40" height="40"/>
-</div>
-
-### **Frameworks and Libraries**
-
-<div style="display: flex; align-items: center; flex-wrap: wrap;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/materialui/materialui-original.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="40" height="40"/>
-   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" width="40" height="40"/>     
-</div>
-
-### **Tools and Technologies**
-
-<div style="display: flex; align-items: center; flex-wrap: wrap;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="50" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg"  width="50" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-plain.svg" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="40" height="40"/>
-</div>
-
----
-
-## Contact
-
-<div>
-  <a href="mailto:thauanlucascpl@gmail.com">
-    <img src="https://img.shields.io/badge/-Gmail-%23D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"/>
-  </a>
-  <a href="https://www.linkedin.com/in/thaua-lucas/?locale=pt_BR" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"/>
-  </a>
-</div>
-
----
-
-## GitHub Stats <img src="https://i.pinimg.com/originals/65/c4/f4/65c4f452571be1261e9c623f7da488ac.gif" width="35px">
 <div align="center">
-  <img height="180em" src="https://github-readme-stats-fork-tahaluh.vercel.app/api/top-langs/?username=tahaluh&layout=compact&langs_count=7&theme=dracula"/>
-  <img height="180em" src="https://github-readme-stats-fork-tahaluh.vercel.app/api?username=tahaluh&show_icons=true&theme=dracula&include_all_commits=true"/>
+
+# Thauã Magalhães
+
+### Software Engineer · Computer Engineering @ UFPB
+
+I build developer tools, networked applications, embedded systems, and practical AI projects.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=githubpages&logoColor=white)](https://tahaluh.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thaua-lucas/)
+[![Email](https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thauanlucascpl@gmail.com)
+
+</div>
+
+## GitHub activity
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tahaluh&theme=github_dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tahaluh&theme=github">
+    <img alt="Thauã's GitHub activity summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tahaluh&theme=github">
+  </picture>
+</div>
+
+## About me
+
+I'm a software engineer and Computer Engineering student at the Federal University of Paraíba (UFPB), based in João Pessoa, Brazil. I enjoy turning technical ideas into useful, understandable products — from VS Code extensions and real-time web applications to network protocol simulators and RP2040 firmware.
+
+My current interests sit at the intersection of:
+
+- developer experience, coding agents, and automation;
+- distributed systems, networking, and real-time applications;
+- embedded systems and computer engineering;
+- applied AI, data analysis, and information theory.
+
+## Selected work
+
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [Codex Account Profiles](https://github.com/tahaluh/codex-account-profiles) | VS Code extension for switching between authorized Codex profiles while preserving shared chats and sessions. Available on the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=tahaluh.tahaluh-codex-account-switcher). | TypeScript, VS Code API, Node.js |
+| [RDT Lab](https://github.com/tahaluh/rdt-lab) | Interactive laboratory for reliable data transfer over real UDP sockets, with live packet visualization, replay, comparison, and performance metrics. | TypeScript, Next.js, WebSocket, SQLite, UDP |
+| [RP2040 Flight Computer](https://github.com/tahaluh/computador-de-bordo-rp2040-bmp180) | Firmware and hardware work for an RP2040-based flight computer, currently validating BMP180 pressure sensing and a compact carrier board. | C++, RP2040, I²C, embedded systems |
+| [PPMC Compressor](https://github.com/tahaluh/ITI-ppmc) | PPMC compression with arithmetic coding plus experiments on context order, progressive learning, and adaptive reset behavior. | Python, compression, data analysis |
+| [Aquário UFPB](https://github.com/aquario-ufpb/aquario) | Open-source information hub for the UFPB Computing Center, built with the university community. | TypeScript, web development |
+
+## Toolbox
+
+**Languages**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=111827)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+
+**Web and infrastructure**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+## Beyond the code
+
+- Computer Technician, IFRN
+- Computer Engineering undergraduate, UFPB
+- Based in João Pessoa, Paraíba, Brazil
+- Open to collaborating on developer tooling, systems, embedded, and educational software
+
+<div align="center">
+
+<sub>Have an interesting technical problem or open-source idea? <a href="mailto:thauanlucascpl@gmail.com">Let's talk.</a></sub>
+
 </div>
