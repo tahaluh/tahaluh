@@ -24,7 +24,7 @@ I build developer tools, networked applications, embedded systems, and practical
 
 ## About me
 
-I'm a software engineer and Computer Engineering student at the Federal University of Paraíba (UFPB), based in João Pessoa, Brazil. I enjoy turning technical ideas into useful, understandable products — from VS Code extensions and real-time web applications to network protocol simulators and RP2040 firmware.
+I'm a software engineer and Computer Engineering student at the Federal University of Paraíba (UFPB), based in João Pessoa, Brazil. I enjoy turning technical ideas into useful, understandable products.
 
 My current interests sit at the intersection of:
 
