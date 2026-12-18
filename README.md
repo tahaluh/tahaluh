@@ -33,6 +33,13 @@ My current interests sit at the intersection of:
 - embedded systems and computer engineering;
 - applied AI, data analysis, and information theory.
 
+## Professional experience
+
+- **Fundação 1Bi · AprendiZAP:** Gatsby-to-Next.js SEO migration and development of ContentiZAP, a Payload, React and TypeScript lesson CMS.
+- **Sticky Games:** AI game creation, RAG integrations, multiplayer SDK modules and observability; the platform processed more than 100,000 unique chats.
+- **Milkbox · Cocolytics:** cold email ingestion and analytics using ClickHouse and Supabase, processing approximately 4 million webhooks per day.
+- **Acelerabit:** healthcare form automation that reduced processing from days to minutes and cut insurance request rejection rates by 50%.
+
 ## Selected work
 
 | Project | What it does | Stack |
