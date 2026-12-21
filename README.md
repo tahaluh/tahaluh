@@ -4,7 +4,7 @@
 
 ### Software Engineer · Computer Engineering @ UFPB
 
-I build developer tools, networked applications, embedded systems, and practical AI projects.
+I build web products, developer tools, and practical AI integrations, from implementation to operation.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=githubpages&logoColor=white)](https://tahaluh.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thaua-lucas/)
@@ -30,8 +30,7 @@ My current interests sit at the intersection of:
 
 - developer experience, coding agents, and automation;
 - distributed systems, networking, and real-time applications;
-- embedded systems and computer engineering;
-- applied AI, data analysis, and information theory.
+- applied AI (RAG and LLM integrations) and data analysis.
 
 ## Professional experience
 
@@ -46,8 +45,6 @@ My current interests sit at the intersection of:
 | --- | --- | --- |
 | [Codex Account Profiles](https://github.com/tahaluh/codex-account-profiles) | VS Code extension for switching between authorized Codex profiles while preserving shared chats and sessions. Available on the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=tahaluh.tahaluh-codex-account-switcher). | TypeScript, VS Code API, Node.js |
 | [RDT Lab](https://github.com/tahaluh/rdt-lab) | Interactive laboratory for reliable data transfer over real UDP sockets, with live packet visualization, replay, comparison, and performance metrics. | TypeScript, Next.js, WebSocket, SQLite, UDP |
-| [RP2040 Flight Computer](https://github.com/tahaluh/computador-de-bordo-rp2040-bmp180) | Firmware and hardware work for an RP2040-based flight computer, currently validating BMP180 pressure sensing and a compact carrier board. | C++, RP2040, I²C, embedded systems |
-| [PPMC Compressor](https://github.com/tahaluh/ITI-ppmc) | PPMC compression with arithmetic coding plus experiments on context order, progressive learning, and adaptive reset behavior. | Python, compression, data analysis |
 | [Aquário UFPB](https://github.com/aquario-ufpb/aquario) | Open-source information hub for the UFPB Computing Center, built with the university community. | TypeScript, web development |
 
 ## Toolbox
@@ -74,7 +71,7 @@ My current interests sit at the intersection of:
 - Computer Technician, IFRN
 - Computer Engineering undergraduate, UFPB
 - Based in João Pessoa, Paraíba, Brazil
-- Open to collaborating on developer tooling, systems, embedded, and educational software
+- Open to collaborating on developer tooling, web systems, applied AI, and educational software
 
 <div align="center">
 
